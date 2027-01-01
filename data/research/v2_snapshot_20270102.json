@@ -1,0 +1,330 @@
+{
+  "financial_summary": [],
+  "fund_nav": [],
+  "fund_rebalance": [
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "688498",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "300604",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "688120",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "688347",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "300857",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "688361",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "002281",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "002436",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "688002",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510500",
+      "report_date": "2027-01-02",
+      "stock_code": "002008",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "300308",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "600519",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "300750",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "601318",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "300502",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "600036",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "601899",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "603259",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "000333",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "510300",
+      "report_date": "2027-01-02",
+      "stock_code": "600900",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300750",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300308",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300502",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300059",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300394",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300408",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300476",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300274",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300604",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "159915",
+      "report_date": "2027-01-02",
+      "stock_code": "300124",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688256",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688012",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688008",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688981",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688041",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688498",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688072",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688347",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688120",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    },
+    {
+      "fund_code": "588000",
+      "report_date": "2027-01-02",
+      "stock_code": "688361",
+      "stock_name": "",
+      "ratio": 0.0,
+      "ts": "2027-01-02T02:21:45+08:00"
+    }
+  ],
+  "announcements": [],
+  "news_items": [],
+  "timestamp": "2027-01-02T02:25:55+08:00",
+  "source": "gha_v2_snapshot"
+}
